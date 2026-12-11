@@ -1,22 +1,18 @@
-# WebThings Shell
+# Webian Shell Touch
 
-WebThings Shell is a web app runtime for smart displays.
+A graphical shell for the web (touch version).
 
-![A UI mockup of WebThings Shell showing system toolbars](https://webthings.io/about/images/webthings_shell_ui_mockup.png)
-
-It can be used to create your own touch screen control panel to view and interact with web applications, e.g. the web interface of [WebThings Gateway](https://webthings.io/gateway/).
-
-- [UI mockups](https://docs.google.com/presentation/d/e/2PACX-1vRuYf4dpo1D9kfjkraS8T5MEyy-1ZWmVOch-ts8anU10RAbDyNVDy0SPF00gk5Of16EBcAhPBV6Og-1/pub?start=false&loop=false&delayms=3000)
+- [UI mockups](https://docs.google.com/presentation/d/e/2PACX-1vRW31WOIOGXZ97ni0-k_PAYwrkZbEam00LzKKF6eBtQHurT0HsIS8JF-ipRKqUPCwhjdbjBs9Wc7VtS/pub?start=false&loop=false&delayms=3000)
 
 
 ## Development
 
-To get started hacking on WebThings Shell first make sure that you have [Git](https://git-scm.com/) installed.
+To get started hacking on Webian Shell Touch first make sure that you have [Git](https://git-scm.com/) installed.
 
 Clone the repository from GitHub:
 
 ```
-$ git clone https://github.com/WebThingsIO/shell.git
+$ git clone https://github.com/webianproject/shell-touch.git
 $ cd shell
 ```
 
@@ -38,6 +34,15 @@ Install dependencies:
 $ npm install
 ```
 
+On Linux, Electron may need its Chromium sandbox helper to be owned by root
+with the setuid bit enabled. If `npm start` reports that `chrome-sandbox` is
+not configured correctly, run:
+
+```
+$ sudo chown root:root node_modules/electron/dist/chrome-sandbox
+$ sudo chmod 4755 node_modules/electron/dist/chrome-sandbox
+```
+
 Start the application:
 
 ```
@@ -50,5 +55,5 @@ Or to run the application with developer tools enabled:
 $ npm run develop
 ```
 
-The application should then start up full screen and load a WebThings Gateway web interface from http://gateway.local if available.
+The application should then start up full screen.
 

@@ -1,7 +1,7 @@
 {
-  "name": "webthings-shell",
+  "name": "webian-shell-touch",
   "version": "0.1.0",
-  "description": "A graphical shell for the web",
+  "description": "A graphical shell for the web (touch version)",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
@@ -10,9 +10,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/WebThingsIO/shell.git"
+    "url": "git+https://github.com/webianproject/shell-touch"
   },
-  "author": "WebThingsIO",
+  "author": "Webian",
   "license": "MPL-2.0",
   "devDependencies": {
     "electron-packager": "^17.1.1"
