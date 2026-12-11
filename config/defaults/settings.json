@@ -1,5 +1,5 @@
 {
-  "homepage": "http://gateway.local",
+  "homepage": "https://webian.org",
   "search_provider": {
     "name": "DuckDuckGo",
     "search_url": "https://duckduckgo.com/?q={searchTerms}"

@@ -1,6 +1,6 @@
 /**
- * WebThings Shell.
- * 
+ * Webian Shell Touch.
+ *
  * Main script starts system chrome.
  */
  const {app, BrowserWindow} = require('electron');
